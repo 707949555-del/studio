@@ -1,0 +1,9 @@
+{
+  "version": "1.1.12",
+  "build": 15,
+  "downloadURL": "https://707949555-del.github.io/studio/vision-studio-1.1.12-macos-arm64.dmg",
+  "sha256": "5972cc51e5a2b696cd8dc68b2e25a6ae20a56272780d164698a647188b4e02db",
+  "size": 67870340,
+  "minimumSystemVersion": "13.0",
+  "notes": "效果图支持逐张翻看及生成前后对比，物体大小支持本机识别、缩放和预览。"
+}
