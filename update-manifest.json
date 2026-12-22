@@ -1,9 +1,9 @@
 {
-  "version": "1.1.12",
-  "build": 15,
-  "downloadURL": "https://707949555-del.github.io/studio/vision-studio-1.1.12-macos-arm64.dmg",
-  "sha256": "5972cc51e5a2b696cd8dc68b2e25a6ae20a56272780d164698a647188b4e02db",
-  "size": 67870340,
+  "version": "1.1.13",
+  "build": 16,
+  "downloadURL": "https://707949555-del.github.io/studio/vision-studio-1.1.13-macos-arm64.dmg",
+  "sha256": "9970d72238733ff6e8715aee76271dea9413f6f5cc4ac974a7877fb942194c40",
+  "size": 67876776,
   "minimumSystemVersion": "13.0",
-  "notes": "效果图支持逐张翻看及生成前后对比，物体大小支持本机识别、缩放和预览。"
+  "notes": "天才猴子成片在 10 MB 及以下时保留原始文件和像素，仅对超限图片进行高质量压缩。"
 }
