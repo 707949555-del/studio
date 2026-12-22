@@ -1,9 +1,9 @@
 {
-  "version": "1.1.13",
-  "build": 16,
-  "downloadURL": "https://707949555-del.github.io/studio/vision-studio-1.1.13-macos-arm64.dmg",
-  "sha256": "9970d72238733ff6e8715aee76271dea9413f6f5cc4ac974a7877fb942194c40",
-  "size": 67876776,
+  "version": "1.1.14",
+  "build": 17,
+  "downloadURL": "https://707949555-del.github.io/studio/vision-studio-1.1.14-macos-arm64.dmg",
+  "sha256": "404411ef838486561898ac20f25876438400f461f6ecc1b6aeb4022c03fc90c9",
+  "size": 67879926,
   "minimumSystemVersion": "13.0",
-  "notes": "天才猴子成片在 10 MB 及以下时保留原始文件和像素，仅对超限图片进行高质量压缩。"
+  "notes": "按官网目录接入天才猴子六代（超清）与（8K），移除旧六代（4K）入口。10 MB 及以下保留原图，8K 超限时优先保留尺寸。"
 }
