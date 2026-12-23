@@ -1,9 +1,9 @@
 {
-  "version": "1.1.14",
-  "build": 17,
-  "downloadURL": "https://707949555-del.github.io/studio/vision-studio-1.1.14-macos-arm64.dmg",
-  "sha256": "404411ef838486561898ac20f25876438400f461f6ecc1b6aeb4022c03fc90c9",
-  "size": 67879926,
+  "version": "1.1.15",
+  "build": 18,
+  "downloadURL": "https://707949555-del.github.io/studio/vision-studio-1.1.15-macos-arm64.dmg",
+  "sha256": "934706a31e9c1a88ad91176b135d9d1e955937babec493fe4a75993ce07f2347",
+  "size": 68061651,
   "minimumSystemVersion": "13.0",
-  "notes": "按官网目录接入天才猴子六代（超清）与（8K），移除旧六代（4K）入口。10 MB 及以下保留原图，8K 超限时优先保留尺寸。"
+  "notes": "效果图支持逐张切换、放大与偏色校准；工作区可无限新建或复制上一工作区内容。"
 }
